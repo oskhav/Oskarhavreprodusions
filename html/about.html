@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Oskar Havre - Professional Photographer</title>
+    <meta name="description" content="Learn about Oskar Havre, a professional photographer with 15+ years of experience in business photography.">
+    <link rel="stylesheet" href="../css/test.css">
+</head>
+<body class="min-h-screen bg-white font-sans">
+    <!-- Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-accent rounded-full flex items-center justify-center">
+                        <span class="text-primary font-bold text-lg">OH</span>
+                    </div>
+                    <span class="text-xl font-semibold text-primary">Oskar Havre Productions</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="../Index.html" class="text-primary hover:text-accent transition-colors font-medium">Home</a>
+                    <a href="services.html" class="text-primary hover:text-accent transition-colors font-medium">Services</a>
+                    <a href="about.html" class="text-primary hover:text-accent transition-colors font-medium">About</a>
+                    <a href="contact.html" class="text-primary hover:text-accent transition-colors font-medium">Contact</a>
+                </div>
+                
+                <button class="md:hidden text-primary" id="mobileMenuButton">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="hidden md:hidden mt-4" id="mobileMenu">
+                <div class="flex flex-col space-y-4">
+                    <a href="../Index.html" class="text-primary hover:text-accent transition-colors font-medium">Home</a>
+                    <a href="services.html" class="text-primary hover:text-accent transition-colors font-medium">Services</a>
+                    <a href="about.html" class="text-primary hover:text-accent transition-colors font-medium">About</a>
+                    <a href="contact.html" class="text-primary hover:text-accent transition-colors font-medium">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section class="py-16 bg-light">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <img src="https://picsum.photos/500/600?random=7" alt="Oskar Havre - Professional Photographer" class="w-full rounded-lg shadow-lg" loading="lazy">
+                    </div>
+                    <div>
+                        <h1 class="text-4xl font-bold text-primary mb-6">About Oskar Havre</h1>
+                        <p class="text-lg text-gray-600 mb-6">
+                            With over 15 years of professional photography experience, Oskar Havre brings a unique artistic vision combined with technical excellence to every project.
+                        </p>
+                        <p class="text-lg text-gray-600 mb-6">
+                            Specializing in business photography, Oskar understands the importance of visual storytelling in today's competitive market. His work has helped numerous companies establish their brand identity and connect with their audience through compelling imagery.
+                        </p>
+                        <p class="text-lg text-gray-600 mb-8">
+                            "My mission is to capture the essence of your business and translate it into powerful visual content that resonates with your target audience and drives results."
+                        </p>
+                        <div class="flex flex-wrap gap-4">
+                            <div class="bg-white px-6 py-4 rounded-lg shadow-sm">
+                                <div class="text-2xl font-bold text-accent text-center">15+</div>
+                                <div class="text-gray-600 text-center">Years Experience</div>
+                            </div>
+                            <div class="bg-white px-6 py-4 rounded-lg shadow-sm">
+                                <div class="text-2xl font-bold text-accent text-center">500+</div>
+                                <div class="text-gray-600 text-center">Projects Completed</div>
+                            </div>
+                            <div class="bg-white px-6 py-4 rounded-lg shadow-sm">
+                                <div class="text-2xl font-bold text-accent text-center">100+</div>
+                                <div class="text-gray-600 text-center">Satisfied Clients</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center text-primary mb-12">Professional Experience</h2>
+                <div class="max-w-4xl mx-auto">
+                    <div class="space-y-8">
+                        <div class="bg-light p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold text-primary mb-2">Freelance Photographer</h3>
+                            <p class="text-gray-600 mb-2">Oskar Havre Productions | 2010 - Present</p>
+                            <p class="text-gray-600">Providing professional photography services to businesses across various industries, with a focus on corporate, product, and event photography.</p>
+                        </div>
+                        
+                        <div class="bg-light p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold text-primary mb-2">Staff Photographer</h3>
+                            <p class="text-gray-600 mb-2">Global Business Magazine | 2006 - 2010</p>
+                            <p class="text-gray-600">Captured compelling images for feature articles, corporate profiles, and business events for a leading international business publication.</p>
+                        </div>
+                        
+                        <div class="bg-light p-6 rounded-lg">
+                            <h3 class="text-xl font-semibold text-primary mb-2">Photo Assistant</h3>
+                            <p class="text-gray-600 mb-2">Metropolitan Studio | 2004 - 2006</p>
+                            <p class="text-gray-600">Assisted senior photographers in commercial shoots, learning the technical and creative aspects of professional business photography.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-accent rounded-full flex items-center justify-center">
+                            <span class="text-primary font-bold">OH</span>
+                        </div>
+                        <span class="text-xl font-semibold">Oskar Havre Productions</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">Professional photography services for businesses seeking exceptional visual content.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">
+                            <i class="fab fa-behance"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="../Index.html" class="text-gray-300 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-white transition-colors">About</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="services.html" class="text-gray-300 hover:text-white transition-colors">Corporate Photography</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-white transition-colors">Product Photography</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-white transition-colors">Portrait Photography</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-white transition-colors">Event Photography</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Oskar Havre Productions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script/script.js"></script>
+</body>
+</html>
